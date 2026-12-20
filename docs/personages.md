@@ -1,11 +1,11 @@
 # Personages
 
-De belangrijkste personages uit dit universum.
-
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
+Deze pagina stelt vijf bekende personages uit het Marvel Cinematic Universe voor.
 
 | Naam | Rol | Eerste verschijning |
 |---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Iron Man (Tony Stark) | Uitvinder en superheld die een hightech harnas gebruikt | Iron Man (2008) |
+| Captain America (Steve Rogers) | Supersoldaat die bekendstaat om zijn schild | Captain America: The First Avenger (2011) |
+| Thor | Asgardiaanse prins en god van de donder | Thor (2011) |
+| Spider-Man (Peter Parker) | Jonge superheld met spinachtige krachten | Captain America: Civil War (2016) |
+| Black Panther (T'Challa) | Koning van Wakanda en beschermer van zijn land | Captain America: Civil War (2016) |
