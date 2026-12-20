@@ -9,3 +9,5 @@ In de films probeert Thanos de zes stenen te verzamelen. Hij wil ze samen gebrui
 De Infinity Stones tonen hoe verschillende verhalen in het MCU met elkaar verbonden zijn. Personages die eerst hun eigen avonturen beleven, krijgen uiteindelijk te maken met hetzelfde grote gevaar. De stenen zijn dus niet alleen krachtige voorwerpen, maar ook een manier om de verschillende films samen te brengen.
 
 De Infinity Stones spelen een belangrijke rol in het Marvel-universum. Ze geven hun eigenaar enorme krachten en kunnen samen het hele universum beïnvloeden. Thanos verzamelt de stenen om zijn plan uit te voeren. Verschillende Avengers proberen hem tegen te houden. De stenen zorgen ervoor dat veel belangrijke gebeurtenissen in de Marvel-films plaatsvinden.
+
+De Infinity Stones tonen hoe groot de krachten binnen het Marvel-universum kunnen zijn.
